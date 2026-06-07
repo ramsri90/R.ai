@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Charcoal OLED-friendly Palette -->
+    <color name="bg_dark">#0A0A0A</color>
+    <color name="bg_card">#1C1C1E</color>
+    <color name="bg_card_border">#2C2C2E</color>
+
+    <!-- Refined Crimson Accent (Modern Red) -->
+    <color name="neon_red">#FF3B30</color>
+    <color name="neon_red_glow">#33FF3B30</color>
+
+    <!-- Intelligent Blue Accent (for thinking/searching states) -->
+    <color name="intelligent_blue">#0A84FF</color>
+    <color name="intelligent_blue_glow">#330A84FF</color>
+
+    <!-- Monochrome palette -->
+    <color name="neon_cyan">#F5F5F7</color>
+    <color name="neon_cyan_dim">#3A3A3C</color>
+
+    <!-- Text Palette -->
+    <color name="text_primary">#F5F5F7</color>
+    <color name="text_dim">#8E8E93</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- System Overrides -->
+    <color name="colorPrimary">#0A0A0A</color>
+    <color name="colorPrimaryVariant">#1C1C1E</color>
+    <color name="colorOnPrimary">#F5F5F7</color>
+    <color name="colorSecondary">#FF3B30</color>
+    <color name="colorSecondaryVariant">#D70015</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSurface">#1C1C1E</color>
+    <color name="colorOnSurface">#F5F5F7</color>
+    <color name="colorBackground">#0A0A0A</color>
+    <color name="colorOnBackground">#F5F5F7</color>
+    <color name="colorError">#FF453A</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>

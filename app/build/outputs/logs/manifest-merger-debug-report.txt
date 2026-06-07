@@ -1,0 +1,504 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:105:9-113:20
+	android:grantUriPermissions
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:109:13-47
+	android:authorities
+		INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:107:13-64
+	android:exported
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:108:13-37
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:106:13-62
+manifest
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:2:1-117:12
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:2:1-117:12
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:2:1-117:12
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:2:1-117:12
+MERGED from [androidx.databinding:viewbinding:8.4.0] /home/vivek/.gradle/caches/9.0.0/transforms/4765dcb70d546f7ceff1a5e171e5aa09/transformed/viewbinding-8.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /home/vivek/.gradle/caches/9.0.0/transforms/92a1c1c6f16b1e6f6cce02f525e7cf92/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/vivek/.gradle/caches/9.0.0/transforms/b51d7052e174e197280618d6160b7c44/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [com.airbnb.android:lottie:6.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e52304c1d21f480fa1fc2ddec9ccc23/transformed/lottie-6.3.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/vivek/.gradle/caches/9.0.0/transforms/31979db0ccbb4b77dbd06de02421a60d/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/vivek/.gradle/caches/9.0.0/transforms/564fb4422cdfe226fe829771d37393de/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/0543bebdf8d4d706f0439bd8a99c78e3/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/b802d61ad8217adc7ca1da0a8ff480b2/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] /home/vivek/.gradle/caches/9.0.0/transforms/ee02c8fba6cede5cee16e2398fc5d47f/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /home/vivek/.gradle/caches/9.0.0/transforms/91721f2305c03fe42f781553560610ac/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/86ffe8e00f9f470e73b25d1e23474ed8/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/5e464d9abebd4b4d0418321ba72d088d/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /home/vivek/.gradle/caches/9.0.0/transforms/0d122268eec74b272358fcf7d86f1dce/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/6fcdff4be9edc80bdd5635255022e2ab/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/a419d7dfdda6f5b8abac089cc26248e8/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/700c133a763c6d5c148d3e73761ab5b9/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/cc3efe84864ac14dc1de46c749edce02/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/8b6a6348b90e5f9404f1f7ea8c9d7e7b/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/3149bd1febe3d014ed01e14789b17e15/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/5eb493ad54c3b63fd49614b3cc4fb834/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/01d310bd39404aab8e05f0972d611922/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/vivek/.gradle/caches/9.0.0/transforms/7e6d2805fc12131ba32cb2967e719013/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/9af2398e475ed2358c7e2b759f1ae8e1/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/40907d0b79bdeaae0ace1e6c5cfec413/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/d79bf124c0ad54b26d0c0c4155b6687b/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e2e0492a2898ad3a8a40c0b88367c3e/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/503f46266912dbb598e7b77e56a056d7/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/7dce7bd2f28f3df8f68846b18fc4cdb5/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/3ee15f1f75c4fc237f8217ab2457e5e2/transformed/lifecycle-service-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/5fa89298ebcc6fea4bc98bfc030cfca4/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/f0cec52bcf4d4a4c3e12fb254c509779/transformed/core-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/vivek/.gradle/caches/9.0.0/transforms/e3ec94fa43de19a5f432d845271be638/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/034afd49e155c0c6fc27fc6af94bf852/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/c23ed5a483d3036b29414823bf42c66f/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/480aec59ad97e20fdc8618f42e627495/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/634fa09ee7c5a211d3c6cf8ba52ec4d9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/5e24f718745aee3e5fb786b70139dc5e/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/51009334b9dc4fea26191c9168b645ad/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/89f0e23454708218b87a45ae131df153/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/99f48db5023e9b8d9a1e9c22a57aed34/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/5a30076f1ec88fc2bbfefc315541d275/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:2:11-69
+queries
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:5:5-10:15
+intent#action:name:android.intent.action.MAIN
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:6:9-8:18
+action#android.intent.action.MAIN
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:7:13-65
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:7:21-62
+package#com.google.android.googlequicksearchbox
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:9:9-75
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:9:18-72
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:13:5-71
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:13:22-68
+uses-permission#android.permission.INTERNET
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:14:5-67
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:14:22-64
+uses-permission#android.permission.CALL_PHONE
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:15:5-69
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:15:22-66
+uses-permission#android.permission.READ_CONTACTS
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:16:5-72
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:16:22-69
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:17:5-80
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:17:22-77
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:18:5-79
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:18:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:19:5-81
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:19:22-78
+uses-permission#android.permission.VIBRATE
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:20:5-66
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:20:22-63
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:21:5-68
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:21:22-65
+uses-permission#android.permission.QUERY_ALL_PACKAGES
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:22:5-77
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:22:22-74
+uses-permission#android.permission.CAMERA
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:25:5-65
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:25:22-62
+uses-permission#android.permission.BLUETOOTH
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:26:5-68
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:26:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:27:5-74
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:27:22-71
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:28:5-76
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:28:22-73
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:29:5-76
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:29:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:30:5-76
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:30:22-73
+uses-permission#android.permission.ACCESS_NOTIFICATION_POLICY
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:31:5-85
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:31:22-82
+uses-permission#android.permission.WRITE_SETTINGS
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:34:5-109
+	tools:ignore
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:34:71-106
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:34:22-70
+uses-permission#android.permission.READ_SMS
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:35:5-67
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:35:22-64
+uses-permission#com.android.alarm.permission.SET_ALARM
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:36:5-78
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:36:22-75
+uses-feature#android.hardware.microphone
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:38:5-88
+	android:required
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:38:62-85
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:38:19-61
+uses-feature#android.hardware.camera
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:39:5-85
+	android:required
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:39:58-82
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:39:19-57
+uses-feature#android.hardware.camera.flash
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:40:5-91
+	android:required
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:40:64-88
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:40:19-63
+application
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:42:5-115:19
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:42:5-115:19
+MERGED from [com.google.android.material:material:1.12.0] /home/vivek/.gradle/caches/9.0.0/transforms/92a1c1c6f16b1e6f6cce02f525e7cf92/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /home/vivek/.gradle/caches/9.0.0/transforms/92a1c1c6f16b1e6f6cce02f525e7cf92/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/vivek/.gradle/caches/9.0.0/transforms/b51d7052e174e197280618d6160b7c44/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/vivek/.gradle/caches/9.0.0/transforms/b51d7052e174e197280618d6160b7c44/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [com.airbnb.android:lottie:6.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e52304c1d21f480fa1fc2ddec9ccc23/transformed/lottie-6.3.0/AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e52304c1d21f480fa1fc2ddec9ccc23/transformed/lottie-6.3.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/634fa09ee7c5a211d3c6cf8ba52ec4d9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/634fa09ee7c5a211d3c6cf8ba52ec4d9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:47:9-35
+	android:label
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:45:9-41
+	android:roundIcon
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:46:9-54
+	android:icon
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:44:9-43
+	android:allowBackup
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:43:9-35
+	android:theme
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:48:9-50
+activity#com.rai.assistant.MainActivity
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:51:9-71:20
+	android:screenOrientation
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:55:13-49
+	android:launchMode
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:54:13-44
+	android:windowSoftInputMode
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:56:13-55
+	android:exported
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:53:13-36
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:52:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:57:13-60:29
+category#android.intent.category.LAUNCHER
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:59:17-77
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:59:27-74
+intent-filter#action:name:android.intent.action.ASSIST+category:name:android.intent.category.DEFAULT
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:63:13-66:29
+action#android.intent.action.ASSIST
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:64:17-71
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:64:25-68
+category#android.intent.category.DEFAULT
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:65:17-76
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:65:27-73
+intent-filter#action:name:android.intent.action.VOICE_COMMAND+category:name:android.intent.category.DEFAULT
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:67:13-70:29
+action#android.intent.action.VOICE_COMMAND
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:68:17-78
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:68:25-75
+service#com.rai.assistant.RAiVoiceInteractionService
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:74:9-85:19
+	android:label
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:76:13-43
+	android:exported
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:78:13-36
+	android:permission
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:77:13-75
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:75:13-55
+meta-data#android.voice_interaction
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:79:13-81:69
+	android:resource
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:81:17-66
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:80:17-57
+intent-filter#action:name:android.service.voice.VoiceInteractionService
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:82:13-84:29
+action#android.service.voice.VoiceInteractionService
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:83:17-88
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:83:25-85
+service#com.rai.assistant.RAiVoiceInteractionSessionService
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:87:9-90:39
+	android:exported
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:90:13-36
+	android:permission
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:89:13-75
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:88:13-62
+service#com.rai.assistant.RAiRecognitionService
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:92:9-103:19
+	android:label
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:94:13-53
+	android:exported
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:96:13-36
+	android:permission
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:95:13-77
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:93:13-50
+meta-data#android.speech.EXTRA_GET_VOICE_DETAILS
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:97:13-99:63
+	android:resource
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:99:17-60
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:98:17-70
+intent-filter#action:name:android.speech.RecognitionService
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:100:13-102:29
+action#android.speech.RecognitionService
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:101:17-76
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:101:25-73
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:110:13-112:54
+	android:resource
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:112:17-51
+	android:name
+		ADDED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml:111:17-67
+uses-sdk
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.4.0] /home/vivek/.gradle/caches/9.0.0/transforms/4765dcb70d546f7ceff1a5e171e5aa09/transformed/viewbinding-8.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.4.0] /home/vivek/.gradle/caches/9.0.0/transforms/4765dcb70d546f7ceff1a5e171e5aa09/transformed/viewbinding-8.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/vivek/.gradle/caches/9.0.0/transforms/92a1c1c6f16b1e6f6cce02f525e7cf92/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/vivek/.gradle/caches/9.0.0/transforms/92a1c1c6f16b1e6f6cce02f525e7cf92/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/vivek/.gradle/caches/9.0.0/transforms/b51d7052e174e197280618d6160b7c44/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/vivek/.gradle/caches/9.0.0/transforms/b51d7052e174e197280618d6160b7c44/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [com.airbnb.android:lottie:6.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e52304c1d21f480fa1fc2ddec9ccc23/transformed/lottie-6.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e52304c1d21f480fa1fc2ddec9ccc23/transformed/lottie-6.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/vivek/.gradle/caches/9.0.0/transforms/31979db0ccbb4b77dbd06de02421a60d/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/vivek/.gradle/caches/9.0.0/transforms/31979db0ccbb4b77dbd06de02421a60d/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/vivek/.gradle/caches/9.0.0/transforms/564fb4422cdfe226fe829771d37393de/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/vivek/.gradle/caches/9.0.0/transforms/564fb4422cdfe226fe829771d37393de/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/0543bebdf8d4d706f0439bd8a99c78e3/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/0543bebdf8d4d706f0439bd8a99c78e3/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/b802d61ad8217adc7ca1da0a8ff480b2/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/b802d61ad8217adc7ca1da0a8ff480b2/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /home/vivek/.gradle/caches/9.0.0/transforms/ee02c8fba6cede5cee16e2398fc5d47f/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /home/vivek/.gradle/caches/9.0.0/transforms/ee02c8fba6cede5cee16e2398fc5d47f/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /home/vivek/.gradle/caches/9.0.0/transforms/91721f2305c03fe42f781553560610ac/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /home/vivek/.gradle/caches/9.0.0/transforms/91721f2305c03fe42f781553560610ac/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/86ffe8e00f9f470e73b25d1e23474ed8/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/86ffe8e00f9f470e73b25d1e23474ed8/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/5e464d9abebd4b4d0418321ba72d088d/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/5e464d9abebd4b4d0418321ba72d088d/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /home/vivek/.gradle/caches/9.0.0/transforms/0d122268eec74b272358fcf7d86f1dce/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/vivek/.gradle/caches/9.0.0/transforms/0d122268eec74b272358fcf7d86f1dce/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/6fcdff4be9edc80bdd5635255022e2ab/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/6fcdff4be9edc80bdd5635255022e2ab/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/a419d7dfdda6f5b8abac089cc26248e8/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/a419d7dfdda6f5b8abac089cc26248e8/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/700c133a763c6d5c148d3e73761ab5b9/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/700c133a763c6d5c148d3e73761ab5b9/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/cc3efe84864ac14dc1de46c749edce02/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/cc3efe84864ac14dc1de46c749edce02/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/8b6a6348b90e5f9404f1f7ea8c9d7e7b/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/8b6a6348b90e5f9404f1f7ea8c9d7e7b/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/3149bd1febe3d014ed01e14789b17e15/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/3149bd1febe3d014ed01e14789b17e15/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/5eb493ad54c3b63fd49614b3cc4fb834/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/5eb493ad54c3b63fd49614b3cc4fb834/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/01d310bd39404aab8e05f0972d611922/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/vivek/.gradle/caches/9.0.0/transforms/01d310bd39404aab8e05f0972d611922/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/vivek/.gradle/caches/9.0.0/transforms/7e6d2805fc12131ba32cb2967e719013/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/vivek/.gradle/caches/9.0.0/transforms/7e6d2805fc12131ba32cb2967e719013/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/9af2398e475ed2358c7e2b759f1ae8e1/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/9af2398e475ed2358c7e2b759f1ae8e1/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/40907d0b79bdeaae0ace1e6c5cfec413/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/40907d0b79bdeaae0ace1e6c5cfec413/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/d79bf124c0ad54b26d0c0c4155b6687b/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/d79bf124c0ad54b26d0c0c4155b6687b/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e2e0492a2898ad3a8a40c0b88367c3e/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/0e2e0492a2898ad3a8a40c0b88367c3e/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/503f46266912dbb598e7b77e56a056d7/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/503f46266912dbb598e7b77e56a056d7/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/7dce7bd2f28f3df8f68846b18fc4cdb5/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/7dce7bd2f28f3df8f68846b18fc4cdb5/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/3ee15f1f75c4fc237f8217ab2457e5e2/transformed/lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/3ee15f1f75c4fc237f8217ab2457e5e2/transformed/lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/5fa89298ebcc6fea4bc98bfc030cfca4/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/5fa89298ebcc6fea4bc98bfc030cfca4/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/f0cec52bcf4d4a4c3e12fb254c509779/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/f0cec52bcf4d4a4c3e12fb254c509779/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/vivek/.gradle/caches/9.0.0/transforms/e3ec94fa43de19a5f432d845271be638/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/vivek/.gradle/caches/9.0.0/transforms/e3ec94fa43de19a5f432d845271be638/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/034afd49e155c0c6fc27fc6af94bf852/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/034afd49e155c0c6fc27fc6af94bf852/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/c23ed5a483d3036b29414823bf42c66f/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/c23ed5a483d3036b29414823bf42c66f/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/480aec59ad97e20fdc8618f42e627495/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/480aec59ad97e20fdc8618f42e627495/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/634fa09ee7c5a211d3c6cf8ba52ec4d9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/634fa09ee7c5a211d3c6cf8ba52ec4d9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/5e24f718745aee3e5fb786b70139dc5e/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/5e24f718745aee3e5fb786b70139dc5e/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/51009334b9dc4fea26191c9168b645ad/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/51009334b9dc4fea26191c9168b645ad/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/89f0e23454708218b87a45ae131df153/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/89f0e23454708218b87a45ae131df153/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/99f48db5023e9b8d9a1e9c22a57aed34/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/99f48db5023e9b8d9a1e9c22a57aed34/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/5a30076f1ec88fc2bbfefc315541d275/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/vivek/.gradle/caches/9.0.0/transforms/5a30076f1ec88fc2bbfefc315541d275/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/vivek/my projects/SreeAssistant/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+permission#com.rai.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+uses-permission#com.rai.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.rai.assistant.app-mergeDebugResources-33:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "/home/vivek/.gradle/caches/9.0.0/transforms/1a354336bf2625898e3718fefda3a2ac/transformed/material-1.11.0/res/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "63",
+                        "endOffsets": "114"
+                    }
+                }
+            ]
+        }
+    ]
+}

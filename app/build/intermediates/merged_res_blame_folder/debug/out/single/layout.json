@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.rai.assistant.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.rai.assistant.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-mergeDebugResources-34:/layout/item_chat_user.xml",
+        "source": "com.rai.assistant.app-main-37:/layout/item_chat_user.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-mergeDebugResources-34:/layout/session_layout.xml",
+        "source": "com.rai.assistant.app-main-37:/layout/session_layout.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-mergeDebugResources-34:/layout/item_chat_assistant.xml",
+        "source": "com.rai.assistant.app-main-37:/layout/item_chat_assistant.xml"
+    }
+]

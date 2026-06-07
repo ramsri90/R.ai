@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">R.Ai</string>
+    <string name="app_description">Your Personal AI Assistant</string>
+    <string name="wake_word_hint">Say &quot;Hey R.Ai&quot; to activate</string>
+    <string name="tap_mic">Tap to speak</string>
+    <string name="listening">Listening…</string>
+    <string name="processing">Processing…</string>
+    <string name="ready">Ready</string>
+    <string name="header_title">R.Ai</string>
+    <string name="initializing">Initializing R.Ai...</string>
+    <string name="wake_word_label">👂  Wake Word — &quot;Hey R.Ai&quot;</string>
+    <string name="chip_time">⏰ Time</string>
+    <string name="chip_weather">🌤 Weather</string>
+    <string name="chip_music">🎵 Music</string>
+    <string name="chip_search">🔍 Search</string>
+    <string name="conversation_hint">Your conversation will appear here...</string>
+    <string name="tap_mic_hint">Tap the mic button to speak</string>
+</resources>

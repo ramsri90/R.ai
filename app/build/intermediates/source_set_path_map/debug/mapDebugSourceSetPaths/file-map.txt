@@ -1,0 +1,38 @@
+com.rai.assistant.app-emoji2-views-helper-1.2.0-0 /home/vivek/.gradle/caches/9.0.0/transforms/0543bebdf8d4d706f0439bd8a99c78e3/transformed/emoji2-views-helper-1.2.0/res
+com.rai.assistant.app-transition-1.5.0-1 /home/vivek/.gradle/caches/9.0.0/transforms/0d122268eec74b272358fcf7d86f1dce/transformed/transition-1.5.0/res
+com.rai.assistant.app-lifecycle-viewmodel-2.7.0-2 /home/vivek/.gradle/caches/9.0.0/transforms/0e2e0492a2898ad3a8a40c0b88367c3e/transformed/lifecycle-viewmodel-2.7.0/res
+com.rai.assistant.app-lottie-6.3.0-3 /home/vivek/.gradle/caches/9.0.0/transforms/0e52304c1d21f480fa1fc2ddec9ccc23/transformed/lottie-6.3.0/res
+com.rai.assistant.app-startup-runtime-1.1.1-4 /home/vivek/.gradle/caches/9.0.0/transforms/1d267bbb2f994c5888c8fe0df048bb4b/transformed/startup-runtime-1.1.1/res
+com.rai.assistant.app-appcompat-resources-1.6.1-5 /home/vivek/.gradle/caches/9.0.0/transforms/31979db0ccbb4b77dbd06de02421a60d/transformed/appcompat-resources-1.6.1/res
+com.rai.assistant.app-lifecycle-service-2.7.0-6 /home/vivek/.gradle/caches/9.0.0/transforms/3ee15f1f75c4fc237f8217ab2457e5e2/transformed/lifecycle-service-2.7.0/res
+com.rai.assistant.app-lifecycle-livedata-2.7.0-7 /home/vivek/.gradle/caches/9.0.0/transforms/40907d0b79bdeaae0ace1e6c5cfec413/transformed/lifecycle-livedata-2.7.0/res
+com.rai.assistant.app-lifecycle-runtime-2.7.0-8 /home/vivek/.gradle/caches/9.0.0/transforms/503f46266912dbb598e7b77e56a056d7/transformed/lifecycle-runtime-2.7.0/res
+com.rai.assistant.app-core-runtime-2.2.0-9 /home/vivek/.gradle/caches/9.0.0/transforms/51009334b9dc4fea26191c9168b645ad/transformed/core-runtime-2.2.0/res
+com.rai.assistant.app-appcompat-1.6.1-10 /home/vivek/.gradle/caches/9.0.0/transforms/564fb4422cdfe226fe829771d37393de/transformed/appcompat-1.6.1/res
+com.rai.assistant.app-coordinatorlayout-1.1.0-11 /home/vivek/.gradle/caches/9.0.0/transforms/5e464d9abebd4b4d0418321ba72d088d/transformed/coordinatorlayout-1.1.0/res
+com.rai.assistant.app-recyclerview-1.1.0-12 /home/vivek/.gradle/caches/9.0.0/transforms/5eb493ad54c3b63fd49614b3cc4fb834/transformed/recyclerview-1.1.0/res
+com.rai.assistant.app-lifecycle-viewmodel-savedstate-2.7.0-13 /home/vivek/.gradle/caches/9.0.0/transforms/5fa89298ebcc6fea4bc98bfc030cfca4/transformed/lifecycle-viewmodel-savedstate-2.7.0/res
+com.rai.assistant.app-emoji2-1.2.0-14 /home/vivek/.gradle/caches/9.0.0/transforms/6050a886a5142616b329b30a5cab8b7e/transformed/emoji2-1.2.0/res
+com.rai.assistant.app-lifecycle-process-2.7.0-15 /home/vivek/.gradle/caches/9.0.0/transforms/6f6b3b9f98d42fba4f72e1d99781e3bc/transformed/lifecycle-process-2.7.0/res
+com.rai.assistant.app-lifecycle-runtime-ktx-2.7.0-16 /home/vivek/.gradle/caches/9.0.0/transforms/7dce7bd2f28f3df8f68846b18fc4cdb5/transformed/lifecycle-runtime-ktx-2.7.0/res
+com.rai.assistant.app-savedstate-1.2.1-17 /home/vivek/.gradle/caches/9.0.0/transforms/7e6d2805fc12131ba32cb2967e719013/transformed/savedstate-1.2.1/res
+com.rai.assistant.app-drawerlayout-1.1.1-18 /home/vivek/.gradle/caches/9.0.0/transforms/86ffe8e00f9f470e73b25d1e23474ed8/transformed/drawerlayout-1.1.1/res
+com.rai.assistant.app-profileinstaller-1.3.0-19 /home/vivek/.gradle/caches/9.0.0/transforms/8defef8d00f50fe4733a88b268ae78ab/transformed/profileinstaller-1.3.0/res
+com.rai.assistant.app-activity-1.8.0-20 /home/vivek/.gradle/caches/9.0.0/transforms/91721f2305c03fe42f781553560610ac/transformed/activity-1.8.0/res
+com.rai.assistant.app-material-1.12.0-21 /home/vivek/.gradle/caches/9.0.0/transforms/92a1c1c6f16b1e6f6cce02f525e7cf92/transformed/material-1.12.0/res
+com.rai.assistant.app-lifecycle-livedata-core-ktx-2.7.0-22 /home/vivek/.gradle/caches/9.0.0/transforms/9af2398e475ed2358c7e2b759f1ae8e1/transformed/lifecycle-livedata-core-ktx-2.7.0/res
+com.rai.assistant.app-constraintlayout-2.1.4-23 /home/vivek/.gradle/caches/9.0.0/transforms/b51d7052e174e197280618d6160b7c44/transformed/constraintlayout-2.1.4/res
+com.rai.assistant.app-viewpager2-1.0.0-24 /home/vivek/.gradle/caches/9.0.0/transforms/b802d61ad8217adc7ca1da0a8ff480b2/transformed/viewpager2-1.0.0/res
+com.rai.assistant.app-cardview-1.0.0-25 /home/vivek/.gradle/caches/9.0.0/transforms/c23ed5a483d3036b29414823bf42c66f/transformed/cardview-1.0.0/res
+com.rai.assistant.app-lifecycle-livedata-core-2.7.0-26 /home/vivek/.gradle/caches/9.0.0/transforms/d79bf124c0ad54b26d0c0c4155b6687b/transformed/lifecycle-livedata-core-2.7.0/res
+com.rai.assistant.app-annotation-experimental-1.4.0-27 /home/vivek/.gradle/caches/9.0.0/transforms/e3ec94fa43de19a5f432d845271be638/transformed/annotation-experimental-1.4.0/res
+com.rai.assistant.app-core-1.13.0-28 /home/vivek/.gradle/caches/9.0.0/transforms/ed4e75938ddf327bacb07fb29df1d889/transformed/core-1.13.0/res
+com.rai.assistant.app-fragment-1.3.6-29 /home/vivek/.gradle/caches/9.0.0/transforms/ee02c8fba6cede5cee16e2398fc5d47f/transformed/fragment-1.3.6/res
+com.rai.assistant.app-core-ktx-1.13.0-30 /home/vivek/.gradle/caches/9.0.0/transforms/f0cec52bcf4d4a4c3e12fb254c509779/transformed/core-ktx-1.13.0/res
+com.rai.assistant.app-pngs-31 /home/vivek/my projects/SreeAssistant/app/build/generated/res/pngs/debug
+com.rai.assistant.app-resValues-32 /home/vivek/my projects/SreeAssistant/app/build/generated/res/resValues/debug
+com.rai.assistant.app-mergeDebugResources-33 /home/vivek/my projects/SreeAssistant/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.rai.assistant.app-mergeDebugResources-34 /home/vivek/my projects/SreeAssistant/app/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.rai.assistant.app-debug-35 /home/vivek/my projects/SreeAssistant/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.rai.assistant.app-debug-36 /home/vivek/my projects/SreeAssistant/app/src/debug/res
+com.rai.assistant.app-main-37 /home/vivek/my projects/SreeAssistant/app/src/main/res

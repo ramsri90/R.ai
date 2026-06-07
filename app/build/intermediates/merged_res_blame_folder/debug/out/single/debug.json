@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/xml_recognition_service.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/xml/recognition_service.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_circle_pulse.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/circle_pulse.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/xml_voice_interaction_service.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/xml/voice_interaction_service.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.rai.assistant.app-main-37:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_bubble_assistant.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/bubble_assistant.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/layout_item_chat_assistant.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/layout/item_chat_assistant.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/raw_assistant_on.mp3.flat",
+        "source": "com.rai.assistant.app-main-37:/raw/assistant_on.mp3"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_circle_glow_bg.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/circle_glow_bg.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/layout_session_layout.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/layout/session_layout.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_card_bg.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.rai.assistant.app-main-37:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_circle_ripple.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/circle_ripple.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_mic_button_bg.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/mic_button_bg.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/xml_file_paths.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/drawable_bubble_user.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/drawable/bubble_user.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/layout_item_chat_user.xml.flat",
+        "source": "com.rai.assistant.app-main-37:/layout/item_chat_user.xml"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/raw_chair_generated.obj.flat",
+        "source": "com.rai.assistant.app-main-37:/raw/chair_generated.obj"
+    },
+    {
+        "merged": "com.rai.assistant.app-merged_res-35:/raw_mic_waves.json.flat",
+        "source": "com.rai.assistant.app-main-37:/raw/mic_waves.json"
+    }
+]
